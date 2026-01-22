@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SNiK</title>
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --bg: #0f172a;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+      background: linear-gradient(180deg, #020617, var(--bg));
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      position: sticky; top: 0; backdrop-filter: blur(10px);
+      background: rgba(2, 6, 23, 0.7); border-bottom: 1px solid #1f2937;
+      z-index: 10;
+    }
+    .container { max-width: 1100px; margin: auto; padding: 1rem; }
+    nav { display: flex; align-items: center; justify-content: space-between; }
+    nav a { color: var(--text); text-decoration: none; margin-left: 1rem; }
+    nav a:hover { color: #c7d2fe; }
+    .hero { padding: 4rem 1rem; text-align: center; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: .5rem; }
+    .hero p { color: var(--muted); max-width: 700px; margin: .5rem auto 1.5rem; }
+    .btn {
+      display: inline-block; padding: .75rem 1.25rem; border-radius: .75rem;
+      background: var(--primary); color: white; text-decoration: none; font-weight: 600;
+      box-shadow: 0 10px 25px rgba(79,70,229,.35);
+    }
+    .btn.secondary { background: #1f2937; box-shadow: none; }
+    section { padding: 3rem 1rem; }
+    .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card { background: linear-gradient(180deg, #0b1220, var(--card)); border: 1px solid #1f2937; border-radius: 1rem; padding: 1.25rem; }
+    .card h3 { margin-bottom: .5rem; }
+    footer { border-top: 1px solid #1f2937; color: var(--muted); }
+    footer p { text-align: center; padding: 1.5rem; }
+    @media (min-width: 768px) {
+      .hero { padding: 5rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <strong>MySite</strong>
+        <div>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Hello, It's SNiK Edits</h1>
+        <p>I build simple, clean websites. This is a starter template you can edit and publish.</p>
+        <a class="btn" href="#projects">View Projects</a>
+        <a class="btn secondary" href="#contact" style="margin-left:.5rem">Contact Me</a>
+      </div>stanleyneri900@gmail.com
+    </section><section id="about">
+  <div class="container">
+    <h2>About Me</h2>
+    <p style="color:var(--muted); max-width: 800px; margin-top:.5rem;">This is a channel for making video edit. You can contact for business.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="grid" style="margin-top:1rem;">
+      <div class="card">
+        <h3>Project One</h3>
+        <p style="color:var(--muted)">Video Editing.</p>
+      </div>I edit short and engaging videos for platforms like TikTok, Instagram Reels,
+and YouTube Shorts. My edits focus on smooth cuts, captions, transitions,
+and music syncing to increase viewer engagement.
+</p>
+      <div class="card">
+        <h3>Project Two</h3>
+        <p style="color:var(--muted)">Promotional video editing.</p>
+      </div>I create promotional videos for brands and small businesses.
+My work includes adding logos, motion text, sound effects,
+and color adjustments to deliver professional results.
+      <div class="card">
+        <h3>Project Three</h3>
+        <p style="color:var(--muted)">YouTube Video Editing.</p>
+      </div>I edit YouTube videos including vlogs, tutorials, and educational content.
+This includes trimming clips, adding background music, text overlays,
+and improving overall video flow and quality.
+    </div>
+    <h3>Caption & Subtitle Editing</h3>
+<p>
+I add clear and well-timed captions and subtitles to videos
+to improve accessibility and audience retention,
+especially for social media content.
+</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h2>Contact</h2>
+    <div class="card" style="max-width:600px; margin-top:1rem;">
+      <form onsubmit="event.preventDefault(); alert('Thanks! This is a demo form.');">
+        <label>Name<br><input required placeholder="Your name" style="width:100%; padding:.6rem; margin:.25rem 0 1rem; border-radius:.5rem; border:1px solid #1f2937; background:#020617; color:var(--text)"></label>
+        <label>Email<br><input type="email" required placeholder="you@email.com" style="width:100%; padding:.6rem; margin:.25rem 0 1rem; border-radius:.5rem; border:1px solid #1f2937; background:#020617; color:var(--text)"></label>
+        <label>Message<br><textarea required rows="4" placeholder="Your message" style="width:100%; padding:.6rem; margin:.25rem 0 1rem; border-radius:.5rem; border:1px solid #1f2937; background:#020617; color:var(--text)"></textarea></label>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+  </main>  <footer>
+    <p>© <span id="year"></span> MySite. All rights reserved.</p>
+  </footer>  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script></body>
+</html>
